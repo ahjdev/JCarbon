@@ -1,0 +1,35 @@
+{
+    "name"       : "ahjdev/jcarbon",
+    "description": "",
+    "keywords"   : [
+      "date",
+      "time",
+      "DateTime"
+    ],
+    "type"   : "library",
+    "license": "GPL-3.0-only",
+    "authors": [
+        {
+            "name" : "AmirHossein Jafari",
+            "email": "amirhosseinjafari8228@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Carbon\\": "./src"
+        }
+    },
+    "require": {
+        "nesbot/carbon": "^3.10"
+    },
+    "require-dev": {
+        "amphp/php-cs-fixer-config": "^2"
+    },
+    "scripts": {
+        "build": [
+            "@cs-fix"
+        ],
+        "cs"    : "PHP_CS_FIXER_IGNORE_ENV=1 php -d pcre.jit=0 vendor/bin/php-cs-fixer fix -v --diff --dry-run",
+        "cs-fix": "PHP_CS_FIXER_IGNORE_ENV=1 php -d pcre.jit=0 vendor/bin/php-cs-fixer fix -v --diff"
+    }
+}
